@@ -11,7 +11,8 @@
         android:layout_height="wrap_content"
         android:layout_marginBottom="16dp"
         android:gravity="end"
-        android:textSize="32sp" />
+        android:textSize="32sp"
+        android:text="" />
 
     <GridLayout
         android:layout_width="match_parent"
@@ -19,24 +20,24 @@
         android:columnCount="4"
         android:rowCount="4">
 
-        <Button android:text="7" />
-        <Button android:text="8" />
-        <Button android:text="9" />
-        <Button android:text="/" />
+        <Button android:id="@+id/btn_7" android:text="7" />
+        <Button android:id="@+id/btn_8" android:text="8" />
+        <Button android:id="@+id/btn_9" android:text="9" />
+        <Button android:id="@+id/btn_div" android:text="/" />
 
-        <Button android:text="4" />
-        <Button android:text="5" />
-        <Button android:text="6" />
-        <Button android:text="*" />
+        <Button android:id="@+id/btn_4" android:text="4" />
+        <Button android:id="@+id/btn_5" android:text="5" />
+        <Button android:id="@+id/btn_6" android:text="6" />
+        <Button android:id="@+id/btn_mul" android:text="*" />
 
-        <Button android:text="1" />
-        <Button android:text="2" />
-        <Button android:text="3" />
-        <Button android:text="-" />
+        <Button android:id="@+id/btn_1" android:text="1" />
+        <Button android:id="@+id/btn_2" android:text="2" />
+        <Button android:id="@+id/btn_3" android:text="3" />
+        <Button android:id="@+id/btn_minus" android:text="-" />
 
-        <Button android:text="0" />
-        <Button android:text="=" />
-        <Button android:text="+" />
+        <Button android:id="@+id/btn_0" android:text="0" />
+        <Button android:id="@+id/btn_equal" android:text="=" />
+        <Button android:id="@+id/btn_plus" android:text="+" />
 
     </GridLayout>
 
